@@ -34,10 +34,9 @@ Commands to manage the Telegram chats linked to portals. These can only be used 
 
 Most of these commands require some admin privileges in the Telegram chat: The bot will inform you if you do not have sufficient permissions.
 
-| Command                    | Usage |
-|----------------------------|-------|
-| **upgrade**                | Upgrade a normal Telegram group to a supergroup. |
-| **invitelink**             | Get a Telegram invite link to the current chat. |
-| **deleteportal**           | Forget the current portal room. Only works for group chats; to delete a private chat portal, simply leave the room. |
-| **setpublic** <_yes/no_> | Change whether or not a supergroup/channel is public. |
-| **groupname** <_name_>   | Change the username of a supergroup/channel. To disable, use `setpublic no`. |
+| Command                       | Usage |
+|-------------------------------|-------|
+| **upgrade**                   | Upgrade a normal Telegram group to a supergroup. |
+| **invitelink**                | Get a Telegram invite link to the current chat. |
+| **deleteportal**              | Forget the current portal room. Only works for group chats; to delete a private chat portal, simply leave the room. |
+| **groupname** <_name_\|`-`>   | Change the username of a supergroup/channel. To disable, use a dash (`-`) as the name. |
