@@ -31,3 +31,10 @@ There are three ways to create private chat portals:
 
 ### Matrix <-> Telegram mappings
 Most non-messaging Matrix actions are ignored in private chat portals. However, Leaving the portal will cause the portal room to be cleaned up and forgotten.
+
+## Bot commands
+Initiating chats with bots is no different from initiating chats with real Telegram users.
+
+The bridge does not yet support Matrix->Telegram bot command translation, which means that you'll probably have to escape the slash at the beginning of commands: `\/command`.
+
+Please note that when messaging a bot for the first time, it may expect you to run `/start` first. The bridge does not do this automatically.
