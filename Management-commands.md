@@ -1,0 +1,44 @@
+# mautrix-telegram management commands
+These commands can be used to interact with the bridge and Telegram in ways not supported by native Matrix actions.
+
+Management commands only work if the bridge bot is in the room. This means that private chat portals do not currently support management commands.
+
+If the room you send the command to does not have users other than you and the bridge bot, you do not have to prefix commands, i.e. you can literally write `help` to get the help message. If the room has more users, you must use the command prefix (`!tg` by default). For example: `!tg help`. The command prefix is always allowed even if it's not required.
+
+## Generic bridge commands
+| Command    | Usage                                     |
+|------------|-------------------------------------------|
+| **help**   | Show this help message.                   |
+| **cancel** | Cancel an ongoing action (such as login). |
+
+## Authentication
+Commands to authenticate with Telegram.
+
+| Command              | Usage |
+|----------------------|-------|
+| **login** <_phone_>  | Request an authentication code. You can only log in in a room with no users other than you and the bridge bot. |
+| **logout**           | Log out from Telegram. |
+| **ping**             | Check if you're logged into Telegram. |
+
+## Initiating chats
+Commands to create and join Telegram chats.
+
+| Command                               | Usage |
+|---------------------------------------|-------|
+| **search** [_-r\|--remote_] <_query_> | Search your contacts or the Telegram servers for users. |
+| **pm** <_identifier_>                 | Open a private chat with the given Telegram user. _identifier_ is either the internal ID, the username or the phone number of the Telegram user. |
+| **join** <_link_>                     | Join a chat with an invite link. _link_ is a complete t.me invite link, e.g. https://t.me/telegram |
+| **create** [_type_]                   | Create a Telegram chat of the given type for the current Matrix. _type_ is either `group`, `supergroup` or `channel`. Defaults to `group` |
+
+## Portal management
+Commands to manage the Telegram chats linked to portals. These can only be used in portal rooms and will directly affect the Telegram chat linked to the portal.
+
+Most of these commands require some admin privileges in the Telegram chat: The bot will inform you if you do not have sufficient permissions.
+
+| Command                    | Usage |
+|----------------------------|-------|
+| **upgrade**                | Upgrade a normal Telegram group to a supergroup. |
+| **invitelink**             | Get a Telegram invite link to the current chat. |
+| **deleteportal**           | Forget the current portal room. Only works for group chats; to delete a private chat portal, simply leave the room. |
+| **setpublic** <_yes/no_> | Change whether or not a supergroup/channel is public. |
+| **groupname** <_name_>   | Change the username of a supergroup/channel. To disable, use `setpublic no`. |
