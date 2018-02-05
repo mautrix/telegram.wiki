@@ -1,4 +1,3 @@
-# mautrix-telegram management commands
 These commands can be used to interact with the bridge and Telegram in ways not supported by native Matrix actions.
 
 Management commands only work if the bridge bot is in the room. This means that private chat portals do not currently support management commands.
