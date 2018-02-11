@@ -12,14 +12,17 @@
    2. Activate with `source .venv/bin/activate`.
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`.
 3. Download [example-config.yaml](https://github.com/tulir/mautrix-telegram/blob/master/example-config.yaml) and save it as `config.yaml`.
-4. Update the config to your liking.
-5. Generate the appservice registration with `python -m mautrix_telegram -g`.
+4. Figure out how to get `alembic.ini` to the right place.
+5. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
+6. Generate the appservice registration with `python -m mautrix_telegram -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
-6. Run the bridge `python -m mautrix_telegram`.
+7. Run the bridge `python -m mautrix_telegram`.
+8. Initialize Alembic with `alembic upgrade head`.
 
 ### Upgrading
-Just run the bridge install command again.
+1. Run the bridge install command again (install step #2).
+3. Update the database with `alembic upgrade head`
 
 ## Development setup
 0. Clone the repository.
@@ -31,3 +34,4 @@ Just run the bridge install command again.
 ### Upgrading
 1. Pull changes from Git
 2. Update dependencies with `pip install --upgrade -r requirements.txt`
+3. Update the database with `alembic upgrade head`
