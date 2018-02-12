@@ -21,5 +21,3 @@ As with login, you shouldn't register in a room with other users.
 
 ## Logging out
 Simply run the `logout` management command.
-
-Please note that the bridge does not currently handle logging out very well: It does not automatically kick you from portal rooms or clean up unused portal rooms after logout.
