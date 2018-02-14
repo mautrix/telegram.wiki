@@ -11,7 +11,6 @@
    1. Create with `virtualenv -p /usr/bin/python3 .venv`.
    2. Activate with `source .venv/bin/activate`.
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`.
-   * If you're using Python 3.5, use the `python3.5` branch instead of `master`.
 3. Download [example-config.yaml](https://github.com/tulir/mautrix-telegram/blob/master/example-config.yaml) and save it as `config.yaml`.
 4. Figure out how to get `alembic.ini` to the right place.
 5. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
@@ -27,13 +26,13 @@
 
 ## Development setup
 0. Clone the repository.
-   * If you're using Python 3.5, use the `python3.5` branch instead of `master`.
 1. _Optional, but strongly recommended:_ Set up a virtual environment (see step #1 of production setup).
-2. Install dependencies with `pip install -r requirements.txt`
+2. Install dependencies with `pip install -r requirements/default.txt`
+   * If you're using Python 3.5, use `3.5.txt` instead of `default.txt`.
 3. Copy `example-config.yaml` to `config.yaml`
 4. Continue from step #4 of production setup
 
 ### Upgrading
 1. Pull changes from Git
-2. Update dependencies with `pip install --upgrade -r requirements.txt`
+2. Update dependencies with `pip install --upgrade -r requirements/default.txt` (again `3.5.txt` for Python 3.5)
 3. Update the database with `alembic upgrade head`
