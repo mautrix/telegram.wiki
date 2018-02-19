@@ -36,7 +36,7 @@ Most of these commands require some admin privileges in the Telegram chat: The b
 
 | Command                        | Usage |
 |--------------------------------|-------|
-| † **ping-bot**                 | Get info of the message relay Telegram bot. |
+| **ping-bot**                 | Get info of the message relay Telegram bot. |
 | **upgrade**                    | Upgrade a normal Telegram group to a supergroup. |
 | **invite-link**                | Get a Telegram invite link to the current chat. |
 | **delete-portal**              | Forget the current portal room. Only works for group chats; to delete a private chat portal, simply leave the room. |
