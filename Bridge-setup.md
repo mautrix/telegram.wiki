@@ -17,12 +17,12 @@
 6. Generate the appservice registration with `python -m mautrix_telegram -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
-7. Run the bridge `python -m mautrix_telegram`.
-8. Initialize Alembic with `alembic upgrade head`.
+7. Create the database with `alembic upgrade head`.
+8. Run the bridge `python -m mautrix_telegram`.
 
 ### Upgrading
 1. Run the bridge install command again (install step #2).
-3. Update the database with `alembic upgrade head`
+2. Update the database with `alembic upgrade head`.
 
 ## Development setup
 0. Clone the repository.
