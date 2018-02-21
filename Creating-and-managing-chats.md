@@ -10,7 +10,7 @@ If a portal room is somehow broken, you can tell the bridge to forget it using t
 ### Using a bot for unauthenticated users
 Since v0.2.0, the bridge supports using a Telegram bot to relay messages for unauthenticated users. Setting up the bot is simple: simply add the bot token to the config (`telegram` → `bot_token`). After that, you can use the `ping-bot` command to check the status of the bot. To activate the bot, simply invite it to the Telegram chat like any other user.
 
-Please note that while it might technically be possible to use a portal with no authenticated users, it is currently not officially supported.
+There is currently no way to set up a portal other than having a user who is in the Telegram chat and logged into Telegram via the portal. However, once set up, the portal should work fine even if the user logs out.
 
 ### Matrix ⟷ Telegram mappings
 Most Matrix actions are mapped to their Telegram counterparts. Inviting and kicking are mapped as-is. Joining rooms will also be mapped as-is once joining with room aliases is supported.
