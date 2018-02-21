@@ -13,10 +13,10 @@ If the room you send the command to does not have users other than you and the b
 ## Authentication
 Commands to authenticate with Telegram.
 
-| Command              | Usage |
-|----------------------|-------|
-| **login** <_phone_>  | Request an authentication code. You can only log in in a room with no users other than you and the bridge bot. |
-| **logout**           | Log out from Telegram. |
+| Command              | Usage                                 |
+|----------------------|---------------------------------------|
+| **login**            | Get instructions on how to log in.    |
+| **logout**           | Log out from Telegram.                |
 | **ping**             | Check if you're logged into Telegram. |
 
 ## Initiating chats
