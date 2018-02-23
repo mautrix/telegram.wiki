@@ -9,6 +9,9 @@
    1. Create with `virtualenv -p /usr/bin/python3 .`.
    2. Activate with `source ./bin/activate`.
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`.
+   * Since the pip devs don't know that deprecating features happens after releasing an alternative, you'll need to install Telethon separately.
+      * For Python 3.6 and up, install `https://github.com/LonamiWebs/Telethon/tarball/6e854325a8e0e800a4f337257293d09006946162#egg=Telethon` 
+      * For Python 3.5, install#  `https://github.com/tulir/Telethon/tarball/24dc21aea3305ef3bb8c7fcaef2025ae65d5c85e#egg=Telethon`
 3. Copy `example-config.yaml` to `config.yaml`
 4. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
