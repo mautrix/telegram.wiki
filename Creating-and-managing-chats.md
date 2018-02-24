@@ -1,5 +1,5 @@
 ## Group chats and channels
-### Creating portals
+### Creating portals from Matrix
 Portal rooms should be created when:
 1. The bridge is (re)started
 2. The user logs in to Telegram
@@ -10,7 +10,8 @@ If a portal room is somehow broken, you can tell the bridge to forget it using t
 ### Using a bot for unauthenticated users
 Since v0.2.0, the bridge supports using a Telegram bot to relay messages for unauthenticated users. Setting up the bot is simple: simply add the bot token to the config (`telegram` → `bot_token`). After that, you can use the `ping-bot` command to check the status of the bot. To activate the bot, simply invite it to the Telegram chat like any other user.
 
-There is currently no way to set up a portal other than having a user who is in the Telegram chat and logged into Telegram via the portal. However, once set up, the portal should work fine even if the user logs out.
+### Creating portals from Telegram
+You can also create portals from Telegram if you have the relay bot set up. Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
 
 ### Matrix ⟷ Telegram mappings
 Most Matrix actions are mapped to their Telegram counterparts. Inviting and kicking are mapped as-is. Joining rooms will also be mapped as-is once joining with room aliases is supported.
