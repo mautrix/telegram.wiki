@@ -14,7 +14,7 @@ Since v0.2.0, the bridge supports using a Telegram bot to relay messages for una
 You can also create portals from Telegram if you have the relay bot set up. Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
 
 ### Matrix ⟷ Telegram mappings
-Most Matrix actions are mapped to their Telegram counterparts. Inviting and kicking are mapped as-is. Joining rooms will also be mapped as-is once joining with room aliases is supported.
+Most Matrix actions are mapped to their Telegram counterparts. Joining, leaving, inviting and kicking are mapped as-is.
 
 Basic power level bridging is implemented. However, there may be some issues that require restarting the bridge to properly sync the power levels. Also, the power level requirements are currently hardcoded as follows:
 
