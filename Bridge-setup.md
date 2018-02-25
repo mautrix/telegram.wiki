@@ -1,5 +1,6 @@
 ## Requirements
 * Python 3.5 or higher with `pip` and `virtualenv`
+* Python 3 development headers (`python3-dev` on Debian-based distros) or equivalent to compile `cryptg`
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 * Telegram app ID and hash (get from [my.telegram.org](https://my.telegram.org/apps))
 
