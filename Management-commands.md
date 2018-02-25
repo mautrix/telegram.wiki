@@ -29,6 +29,14 @@ Commands to create and join Telegram chats.
 | **join** <_link_>                     | Join a chat with an invite link. _link_ is a complete t.me invite link, e.g. https://t.me/telegram |
 | **create** [_type_]                   | Create a Telegram chat of the given type for the current Matrix. _type_ is either `group`, `supergroup` or `channel`. Defaults to `group` |
 
+## Miscellaneous things
+| Command                               | Usage                                                    |
+|---------------------------------------|----------------------------------------------------------|
+| **search** [_-r\|--remote_] <_query_> | Search your contacts or the Telegram servers for users.  |
+| † **sync** [`chats`\|`contacts`\|`me`]  | Synchronize your chat portals, contacts and/or own info. |
+| † **ping-bot**                          | Get info of the message relay Telegram bot.              |
+
+
 ## Portal management
 Commands to manage the Telegram chats linked to portals. These can only be used in portal rooms and will directly affect the Telegram chat linked to the portal.
 
@@ -36,11 +44,10 @@ Most of these commands require some admin privileges in the Telegram chat: The b
 
 | Command                        | Usage |
 |--------------------------------|-------|
-| **ping-bot**                 | Get info of the message relay Telegram bot. |
 | **upgrade**                    | Upgrade a normal Telegram group to a supergroup. |
 | **invite-link**                | Get a Telegram invite link to the current chat. |
 | **delete-portal**              | Forget the current portal room. Only works for group chats; to delete a private chat portal, simply leave the room. |
 | **clean-rooms**                | Clean up unused portal/management rooms. |
 | **group-name** <_name_\|`-`>   | Change the username of a supergroup/channel. To disable, use a dash (`-`) as the name. |
 
-† Upcoming command (in a pull request)
+† Not yet in a release
