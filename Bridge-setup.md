@@ -9,8 +9,8 @@
 1. Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .`.
    2. Activate with `source ./bin/activate`.
-2. Install the bridge with `pip install --process-dependency-links --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`.
-   * The warnings related to `--process-dependency-links` and Telethon installation are normal, since the pip devs don't know that deprecating features happens after releasing an alternative
+2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`.
+   * For Python 3.5, you'll need to use the `--process-dependency-links` flag. The warnings related to that are normal, since the pip devs don't know that deprecating features happens after releasing an alternative.
 3. Copy `example-config.yaml` to `config.yaml`
 4. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
