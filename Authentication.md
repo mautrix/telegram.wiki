@@ -3,19 +3,30 @@ Support for using a bot to transmit messages is planned ([#4](https://github.com
 ## Logging in
 As logging in requires you to send the phone code and possibly also your 2FA password, make sure to run the commands in a management room (i.e. a room with no other users than you and the appservice bot)
 
-1. Request a Telegram auth code with `login <phone number>`.
-2. The bot should prompt you to send your auth code to the room: send it once it does.
-3. If you have two-factor authentication enabled, again wait for the prompt and then send your password to the room.
-4. If all went well, the bot should inform you of a successful login and the bridge should start creating portal rooms for all your Telegram groups and invite you to them.
+1. Start the login process with `login`.
+2. The bot should tell you to use the web interface or login in-Matrix. If you have enabled both login modes in the config, the bot will give you both options.
 
-Please note that creating portal rooms may take a while if there are a lot of users who the bridge hasn't encountered before: Synchronizing Telegram user/chat metadata like avatars is not (yet) asynchronous.
+### In-Matrix login
+3. Send your phone number to the room.
+4. The bot should prompt you to send your auth code to the room: send it once it does.
+5. If you have two-factor authentication enabled, again wait for the prompt and then send your password to the room.
+
+
+### Web login
+3. Click the link sent by the bot, enter your phone number and click "Request code".
+4. Enter your code and click "Sign in".
+5. If you have two-factor authentication enabled, enter your password and click "Sign in" again.
+
+---
+
+6. If all went well, the bot should inform you of a successful login and the bridge should start creating portal rooms for all your Telegram groups and invite you to them. The bridge won't automatically create rooms for private chats: see "Private messages" at the bottom of [Creating and managing chats](https://github.com/tulir/mautrix-telegram/wiki/Creating-and-managing-chats#private-messages)
 
 ## Registering
-As with login, you shouldn't register in a room with other users.
+As with login, you shouldn't register in a room with other users. Registering via the web UI is not currently possible.
 
-**Registration is not yet implemented, but once it is, it should go something like this:**
+**Registration has not been tested, but it should work like this:**
 
-1. Request a Telegram auth code with `register <phone number>`
+1. Request a Telegram auth code with `register <phone number> <full name for Telegram>`
 2. The bot should prompt you to send your auth code to the room: send it once it does.
 3. The bot should inform you of a successful registration, after which you can join groups with your own name or start private chats.
 
