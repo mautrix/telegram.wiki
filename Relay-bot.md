@@ -10,10 +10,10 @@ You can also create portals from Telegram if you have the relay bot set up. Simp
 |----------------------|---------------------------------------------------------------------------|
 | **/invite** [_mxid_] | Invite a Matrix user to the portal room.                                  |
 | **/portal**          | Create the portal if it does not exist and get the join info.             |
-| **/id**              | Get the prefixed ID of the chat that can be used with `!create` in Matrix |
+| **/id**              | Get the prefixed ID of the chat that can be used with `!bridge` in Matrix |
 
 If you have your own Telegram bot for the bridge, you can copy this to the `/setcommands` BotFather command:
 ```
 invite - Invite a Matrix user to the portal room.
 portal - Create the portal if it does not exist and get the join info.
-id - Get the prefixed ID of the chat that can be used with `!create` in Matrix
+id - Get the prefixed ID of the chat that can be used with `!bridge` in Matrix
