@@ -1,5 +1,3 @@
-Support for using a bot to transmit messages is planned ([#4](https://github.com/tulir/mautrix-telegram/issues/4)), but not yet implemented. Therefore, every user using the bridge must be logged in.
-
 ## Logging in
 As logging in requires you to send the phone code and possibly also your 2FA password, make sure to run the commands in a management room (i.e. a room with no other users than you and the appservice bot)
 
