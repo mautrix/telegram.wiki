@@ -47,7 +47,8 @@ Most of these commands require some admin privileges in the Telegram chat: The b
 | **upgrade**                    | Upgrade a normal Telegram group to a supergroup. |
 | **invite-link**                | Get a Telegram invite link to the current chat. |
 | **delete-portal**              | Remove all users from the current portal room and forget the portal. Only works for group chats; to delete a private chat portal, simply leave the room. |
-| **unbridge**                   | Remove puppets from the current portal room and forget the portal. |
+| † **unbridge**                   | Remove puppets from the current portal room and forget the portal. |
+| † **bridge** [_id_]              | Bridge the current Matrix room to the Telegram chat with the given ID. The ID must be the prefixed version that you get with the `/id` command of the Telegram-side bot. |
 | **clean-rooms**                | Clean up unused portal/management rooms. |
 | **group-name** <_name_\|`-`>   | Change the username of a supergroup/channel. To disable, use a dash (`-`) as the name. |
 
