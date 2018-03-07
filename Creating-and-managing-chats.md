@@ -1,11 +1,19 @@
 ## Group chats and channels
-### Creating portals from Matrix
-Portal rooms should be created when:
+### New Matrix rooms for existing Telegram chats
+New portal rooms for existing Telegram chats should be created when:
 1. The bridge is (re)started
 2. The user logs in to Telegram
 3. A message or an invite is received in the Telegram chat
 
 If a portal room is somehow broken, you can tell the bridge to forget it using the command `delete-portal`. The portal room will be recreated when one of the conditions above is fulfilled.
+
+### New Telegram chats for existing Matrix rooms
+You can use the `create` command to create a new Telegram chat for an existing Matrix room. Before running the command, make sure you have invited your appservice bot to the room, given the bot PL 100 and removed PL 100 from everyone else.
+
+### Existing Telegram chats to existing Matrix rooms
+_New in version 0.2.0_
+
+Get the ID of the Telegram chat with the `/id` command of the relay bot. If you don't have/want a relay bot, figure out another way to get the telegram chat ID, and make sure it's prefixed (`-100` for channels and `-` for chats). Then, run `bridge <chat ID>` in the room you want to bridge. Again, make sure that the appservice bot is in the room and the power levels are correct like in the previous section.
 
 ### Matrix ⟷ Telegram mappings
 Most Matrix actions are mapped to their Telegram counterparts. Joining, leaving, inviting and kicking are mapped as-is.
