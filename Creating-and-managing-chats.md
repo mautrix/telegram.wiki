@@ -5,13 +5,7 @@ Portal rooms should be created when:
 2. The user logs in to Telegram
 3. A message or an invite is received in the Telegram chat
 
-If a portal room is somehow broken, you can tell the bridge to forget it using the command `deleteportal`. The portal room will be recreated when one of the conditions above is fulfilled.
-
-### Using a bot for unauthenticated users
-Since v0.2.0, the bridge supports using a Telegram bot to relay messages for unauthenticated users. Setting up the bot is simple: simply add the bot token to the config (`telegram` → `bot_token`). After that, you can use the `ping-bot` command to check the status of the bot. To activate the bot, simply invite it to the Telegram chat like any other user.
-
-#### Creating portals from Telegram
-You can also create portals from Telegram if you have the relay bot set up. Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
+If a portal room is somehow broken, you can tell the bridge to forget it using the command `delete-portal`. The portal room will be recreated when one of the conditions above is fulfilled.
 
 ### Matrix ⟷ Telegram mappings
 Most Matrix actions are mapped to their Telegram counterparts. Joining, leaving, inviting and kicking are mapped as-is.
@@ -41,6 +35,6 @@ Most non-messaging Matrix actions are ignored in private chat portals. However, 
 ## Bot commands
 Initiating chats with bots is no different from initiating chats with real Telegram users.
 
-Since 0.2.0, the bridge will translate Matrix->Telegram bot commands at the start of the message from `!command` to `/command`.
+_New in version 0.2.0:_ The bridge will translate Matrix->Telegram bot commands at the start of the message from `!command` to `/command`.
 
 Please note that when messaging a bot for the first time, it may expect you to run `/start` first. The bridge does not do this automatically.
