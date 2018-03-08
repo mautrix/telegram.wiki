@@ -1,6 +1,5 @@
 ## Requirements
 * Python 3.5 or higher with `pip` and `virtualenv`
-* Python 3 development headers (`python3-dev` on Debian-based distros) or equivalent to compile `cryptg`
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 * Telegram app ID and hash (get from [my.telegram.org](https://my.telegram.org/apps))
 
@@ -11,6 +10,7 @@
    2. Activate with `source ./bin/activate`
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`
    * For Python 3.5, you'll need to use the `--process-dependency-links` flag. The warnings related to that are normal, since the pip devs don't know that deprecating features happens after releasing an alternative.
+   * Optionally, add `[optional_dependencies]` to the end of the URL where `optional_dependencies` is a comma-separated list containing `highlight_edits` and/or `fast_crypto`.
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
@@ -29,6 +29,7 @@
 1. _Optional, but strongly recommended:_ Set up a virtual environment (see step #1 of production setup).
 2. Install dependencies with `pip install -r requirements/default.txt`
    * If you're using Python 3.5, use `3.5.txt` instead of `default.txt`.
+   * Optionally, install extra dependencies from `requirements/optional.txt`
 3. Continue from step #3 of production setup.
 
 ### Upgrading
