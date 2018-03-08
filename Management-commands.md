@@ -36,6 +36,7 @@ Commands to create and join Telegram chats.
 | **search** [_-r\|--remote_] <_query_> | Search your contacts or the Telegram servers for users.  |
 | † **sync** [`chats`\|`contacts`\|`me`]  | Synchronize your chat portals, contacts and/or own info. |
 | † **ping-bot**                          | Get info of the message relay Telegram bot.              |
+| † **set-pl** <_level_> [_mxid_]         | Set a temporary power level without affecting Telegram.  |
 
 
 ## Portal management
