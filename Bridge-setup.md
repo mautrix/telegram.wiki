@@ -10,7 +10,7 @@
    2. Activate with `source ./bin/activate`
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`
    * For Python 3.5, you'll need to use the `--process-dependency-links` flag. The warnings related to that are normal, since the pip devs don't know that deprecating features happens after releasing an alternative.
-   * Optionally, add `[optional_dependencies]` to the end of the URL where `optional_dependencies` is a comma-separated list containing `highlight_edits` and/or `fast_crypto`.
+   * Optionally, add `[all]` to the end of the URL install optional dependencies.
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
