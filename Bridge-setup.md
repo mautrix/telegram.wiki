@@ -26,7 +26,9 @@
 
 ## Development setup
 0. Clone the repository.
-1. _Optional, but strongly recommended:_ Set up a virtual environment (see step #1 of production setup).
+1. _Optional, but strongly recommended:_ Set up a virtual environment.
+   1. Create with `virtualenv -p /usr/bin/python3 .venv`
+   2. Activate with `source .venv/bin/activate`
 2. Install dependencies with `pip install -r requirements/default.txt`
    * If you're using Python 3.5, use `3.5.txt` instead of `default.txt`.
    * Optionally, install extra dependencies from `requirements/optional.txt`
