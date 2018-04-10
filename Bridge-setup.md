@@ -17,7 +17,7 @@
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
 6. Add the path to the registration file to your synapse `homeserver.yaml` under `app_service_config_files`.
-7. Create the database with `alembic upgrade head`. It's important to use `alembic` to create the database so that you won't have to mess with manual database updates later.
+7. Create the database with `alembic upgrade head`.
 8. Run the bridge `python -m mautrix_telegram`.
 
 ### Upgrading
