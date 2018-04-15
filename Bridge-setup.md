@@ -8,9 +8,9 @@
 1. Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
-2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master`
+2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master#egg=mautrix_telegram[all]`
    * For Python 3.5, you'll need to use the `--process-dependency-links` flag. The warnings related to that are normal, since the pip devs don't know that deprecating features happens after releasing an alternative.
-   * Optionally, add `[all]` to the end of the URL install optional dependencies.
+   * If you don't want optional dependencies, you can remove the `[all]` at the end of the URL.
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
@@ -37,4 +37,5 @@
 ### Upgrading
 1. Pull changes from Git.
 2. Update dependencies with `pip install --upgrade -r requirements/default.txt` (again `3.5.txt` for Python 3.5).
+   * If you installed optional dependencies, update them too.
 3. Update the database with `alembic upgrade head`
