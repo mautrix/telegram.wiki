@@ -2,6 +2,11 @@
 * Python 3.5 or higher with `pip` and `virtualenv`
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 * Telegram app ID and hash (get from [my.telegram.org](https://my.telegram.org/apps))
+* If installing optional dependencies:
+  * `cryptg` and `lxml` require `python3-dev` or equivalent package and a C compiler (`build-essential` in Debian)
+  * `lxml` also requires `libxml2-dev` and `libxslt-dev`
+  * `moviepy` requires `ffmpeg` or equivalent package. Can also be downloaded by running `import imageio; imageio.plugins.ffmpeg.download()` in Python after installing `moviepy`.
+
 
 ## Production setup
 0. Create a directory for the bridge.
