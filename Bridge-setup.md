@@ -5,7 +5,7 @@
 * If installing optional dependencies:
   * `cryptg` and `lxml` require `python3-dev` or equivalent package and a C compiler (`build-essential` in Debian)
   * `lxml` also requires `libxml2-dev` and `libxslt-dev`
-  * `moviepy` requires `ffmpeg` or equivalent package. Can also be downloaded by running `import imageio; imageio.plugins.ffmpeg.download()` in Python after installing `moviepy`.
+  * ~~`moviepy` requires `ffmpeg` or equivalent package. Can also be downloaded by running `import imageio; imageio.plugins.ffmpeg.download()` in Python after installing `moviepy`.~~ Apparently moviepy now automatically downloads ffmpeg even if it was installed via the package manager.
 
 
 ## Production setup
