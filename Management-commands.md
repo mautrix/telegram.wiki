@@ -16,7 +16,7 @@ Commands to authenticate with Telegram.
 | Command              | Usage                                 |
 |----------------------|---------------------------------------|
 | **login**            | Get instructions on how to log in.    |
-| † **register** <_phone_> <_full name_> | Register to Telegram. |
+| **register** <_phone_> <_full name_> | Register to Telegram. |
 | **logout**           | Log out from Telegram.                |
 | **ping**             | Check if you're logged into Telegram. |
 
@@ -33,9 +33,9 @@ Commands to create and join Telegram chats.
 | Command                               | Usage                                                    |
 |---------------------------------------|----------------------------------------------------------|
 | **search** [_-r\|--remote_] <_query_> | Search your contacts or the Telegram servers for users.  |
-| † **sync** [`chats`\|`contacts`\|`me`]  | Synchronize your chat portals, contacts and/or own info. |
-| † **ping-bot**                          | Get info of the message relay Telegram bot.              |
-| † **set-pl** <_level_> [_mxid_]         | Set a temporary power level without affecting Telegram.  |
+| **sync** [`chats`\|`contacts`\|`me`]  | Synchronize your chat portals, contacts and/or own info. |
+| **ping-bot**                          | Get info of the message relay Telegram bot.              |
+| **set-pl** <_level_> [_mxid_]         | Set a temporary power level without affecting Telegram.  |
 
 
 ## Portal management
@@ -48,11 +48,11 @@ Most of these commands require some admin privileges in the Telegram chat: The b
 | **upgrade**                    | Upgrade a normal Telegram group to a supergroup. |
 | **invite-link**                | Get a Telegram invite link to the current chat. |
 | **delete-portal**              | Remove all users from the current portal room and forget the portal. Only works for group chats; to delete a private chat portal, simply leave the room. |
-| † **unbridge**                   | Remove puppets from the current portal room and forget the portal. |
-| † **bridge** [_id_]              | Bridge the current Matrix room to the Telegram chat with the given ID. The ID must be the prefixed version that you get with the `/id` command of the Telegram-side bot. |
+| **unbridge**                   | Remove puppets from the current portal room and forget the portal. |
+| **bridge** [_id_]              | Bridge the current Matrix room to the Telegram chat with the given ID. The ID must be the prefixed version that you get with the `/id` command of the Telegram-side bot. |
 | **clean-rooms**                | Clean up unused portal/management rooms. |
 | **group-name** <_name_\|`-`>   | Change the username of a supergroup/channel. To disable, use a dash (`-`) as the name. |
-| † **filter** <`whitelist`\|`blacklist`> <_chat ID_> | Allow or disallow bridging a specific chat. |
-| † **filter-mode** <`whitelist`\|`blacklist`> | Change whether the bridge will allow or disallow bridging rooms by default. |
+| **filter** <`whitelist`\|`blacklist`> <_chat ID_> | Allow or disallow bridging a specific chat. |
+| **filter-mode** <`whitelist`\|`blacklist`> | Change whether the bridge will allow or disallow bridging rooms by default. |
 
-† Not yet in a release
+<!-- † Not yet in a release -->
