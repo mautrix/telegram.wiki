@@ -52,5 +52,7 @@ Most of these commands require some admin privileges in the Telegram chat: The b
 | † **bridge** [_id_]              | Bridge the current Matrix room to the Telegram chat with the given ID. The ID must be the prefixed version that you get with the `/id` command of the Telegram-side bot. |
 | **clean-rooms**                | Clean up unused portal/management rooms. |
 | **group-name** <_name_\|`-`>   | Change the username of a supergroup/channel. To disable, use a dash (`-`) as the name. |
+| † **filter** <`whitelist`\|`blacklist`> <_chat ID_> | Allow or disallow bridging a specific chat. |
+| † **filter-mode** <`whitelist`\|`blacklist`> | Change whether the bridge will allow or disallow bridging rooms by default. |
 
 † Not yet in a release
