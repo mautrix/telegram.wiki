@@ -3,17 +3,18 @@ _New in version 0.2.0_
 The bridge supports using a Telegram bot to relay messages for unauthenticated users. Setting up the bot is simple: simply add the bot token to the config (`telegram` → `bot_token`). After that, you can use the `ping-bot` command to check the status of the bot. To activate the bot, simply invite it to the Telegram chat like any other user. The `ping-bot` command replies with the bot user pill, so you can easily click that and click invite in Riot.
 
 ## Creating relaybot portals from Telegram
-You can also create portals from Telegram if you have the relay bot set up. Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
+You can also create portals from Telegram if you have the relay bot set up and have allowed creating portals from telegram in the config (`bridge` → `relaybot` → `authless_portals`). Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
 
 ## Commands
-| Command              | Usage                                                                     |
-|----------------------|---------------------------------------------------------------------------|
-| **/invite** [_mxid_] | Invite a Matrix user to the portal room.                                  |
-| **/portal**          | Create the portal if it does not exist and get the join info.             |
-| **/id**              | Get the prefixed ID of the chat that can be used with `!bridge` in Matrix |
+| Command              | Usage                                                         |
+|----------------------|---------------------------------------------------------------|
+| **/invite** [_mxid_] | Invite a Matrix user to the portal room.                      |
+| **/portal**          | Create the portal if it does not exist and get the join info. |
+| **/id**              | Get the prefixed ID of the chat that can be used with `!tg bridge` and `!tg filter` in Matrix |
 
 If you have your own Telegram bot for the bridge, you can copy this to the `/setcommands` BotFather command:
 ```
 invite - Invite a Matrix user to the portal room.
 portal - Create the portal if it does not exist and get the join info.
-id - Get the prefixed ID of the chat that can be used with `!bridge` in Matrix
+id - Get the prefixed ID of the chat that can be used with `!tg bridge` and `!tg filter` in Matrix
+```
