@@ -8,7 +8,9 @@ New portal rooms for existing Telegram chats should be created when:
 If a portal room is somehow broken, you can tell the bridge to forget it using the command `delete-portal`. The portal room will be recreated when one of the conditions above is fulfilled.
 
 ### New Telegram chats for existing Matrix rooms
-You can use the `create` command to create a new Telegram chat for an existing Matrix room. Before running the command, make sure you have invited your appservice bot to the room, given the bot PL 100 and removed PL 100 from everyone else.
+You can use the `create` command to create a new Telegram chat for an existing Matrix room.
+
+~~Before running the command, make sure you have invited your appservice bot to the room, given the bot PL 100 and removed PL 100 from everyone else.~~ As of 0.2.0, the bridge will function even without power levels.
 
 ### Existing Telegram chats to existing Matrix rooms
 _New in version 0.2.0_
