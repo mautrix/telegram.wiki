@@ -15,17 +15,17 @@
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master#egg=mautrix_telegram[all]`
    * If you don't want optional dependencies, you can remove the `[all]` at the end of the URL.
 3. Copy `example-config.yaml` to `config.yaml`.
-4. Update the config to your liking. If you change the database URI, you might also need to change it in `alembic.ini`
+4. Update the config to your liking.
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
 6. Add the path to the registration file to your synapse `homeserver.yaml` under `app_service_config_files`.
-7. Create the database with `alembic upgrade head`.
+7. Create the database with `alembic upgrade head`. If you have a custom config path, use `alembic -x config=/path/to/config.yaml upgrade head`
 8. Run the bridge `python -m mautrix_telegram`.
 
 ### Upgrading
 1. Run the bridge install command again (install step #2).
-2. Update the database with `alembic upgrade head`.
+2. Update the database with the command in install step #7.
 
 ## Development setup
 0. Clone the repository.
@@ -33,11 +33,11 @@
    1. Create with `virtualenv -p /usr/bin/python3 .venv`
    2. Activate with `source .venv/bin/activate`
 2. Install dependencies with `pip install -r requirements.txt`
-   * Optionally, install extra dependencies from `optional-requirements.txt`
+   * Optionally, add `-r optional-requirements.txt` at the end to include them
 3. Continue from step #3 of production setup.
 
 ### Upgrading
 1. Pull changes from Git.
 2. Update dependencies with `pip install --upgrade -r requirements.txt`.
-   * If you installed optional dependencies, update them too.
-3. Update the database with `alembic upgrade head`
+   * If you installed optional dependencies, include `-r optional-requirements.txt` again to update them too.
+3. Update the database with the command in install step #7.
