@@ -2,7 +2,7 @@ These commands can be used to interact with the bridge and Telegram in ways not 
 
 Management commands only work if the bridge bot is in the room. This means that private chat portals do not currently support management commands.
 
-If the room you send the command to does not have users other than you and the bridge bot, you do not have to prefix commands, i.e. you can literally write `help` to get the help message. If the room has more users, you must use the command prefix (`!tg` by default). For example: `!tg help`. The command prefix is always allowed even if it's not required.
+If the room you send the command to does not have users other than you and the bridge bot, you do not have to prefix commands, i.e. you can literally write `help` to get the help message. **If the room has more users, you must use the command prefix (`!tg` by default). For example: `!tg help`.** The command prefix is always allowed even if it's not required.
 
 ## Generic bridge commands
 | Command    | Usage                                     |
