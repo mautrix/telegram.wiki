@@ -1,3 +1,5 @@
+_New in version 0.2.0_
+
 ## Requirements
 * Docker
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
