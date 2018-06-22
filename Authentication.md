@@ -16,6 +16,15 @@ _New in version 0.2.0_
 4. Enter your code and click "Sign in".
 5. If you have two-factor authentication enabled, enter your password and click "Sign in" again.
 
+### Web login with bot token
+_New in version 0.3.0_
+
+You can also log in with your own relay bot. This is more limited than real accounts, but it means you can appear as yourself on Telegram without giving the bridge access to your real account.
+
+3. Click the link sent by the bot and click "Use bot token".
+4. Enter your bot token and click "Sign in".
+5. Go to step 6.
+
 ---
 
 6. If all went well, the bot should inform you of a successful login and the bridge should start creating portal rooms for all your Telegram groups and invite you to them. The bridge won't automatically create rooms for private chats: see "Private messages" at the bottom of [Creating and managing chats](https://github.com/tulir/mautrix-telegram/wiki/Creating-and-managing-chats#private-messages)
