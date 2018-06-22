@@ -1,5 +1,5 @@
 ## Logging in
-As logging in requires you to send the phone code and possibly also your 2FA password, make sure to run the commands in a management room (i.e. a room with no other users than you and the appservice bot)
+As logging in requires you to send the phone code and possibly also your 2FA password, make sure to run the commands in a management room (i.e. a room with no other users than you and the appservice bot). If you have 2-factor auth enabled, you should use the web login, as otherwise the homeserver database will contain your password in plaintext form.
 
 1. Start the login process with `login`.
 2. The bot should tell you to use the web interface or login in-Matrix. If you have enabled both login modes in the config, the bot will give you both options.
