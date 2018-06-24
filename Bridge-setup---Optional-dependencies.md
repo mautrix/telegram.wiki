@@ -2,7 +2,7 @@ The optional dependencies can be enabled separately by replacing `[all]` with a 
 
 | pip extra name      | Required packages | Description                                                        |
 |---------------------|-------------------|--------------------------------------------------------------------|
-| † `highlight_edits` | lxml              | Highlight the edited parts of messages.                            |
+| †`highlight_edits` | lxml              | Highlight the edited parts of messages.                            |
 | `better_formatter`  | lxml              | A better lxml etree-based formatter for Matrix->Telegram messages. |
 | `fast_crypto`       | cryptg            | Uses native code for Telegram crypto stuff instead of pure Python. |
 | `webp_convert`      | Pillow            | WebP <-> PNG conversion for stickers.                              |
