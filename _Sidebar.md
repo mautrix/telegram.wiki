@@ -1,4 +1,5 @@
-* **[Home](https://github.com/tulir/mautrix-telegram/wiki)**
+### [Home](https://github.com/tulir/mautrix-telegram/wiki)
+
 * **[Setup](https://github.com/tulir/mautrix-telegram/wiki/Bridge-setup)**
   * [Optional dependencies](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies)
   * [Docker](https://github.com/tulir/mautrix-telegram/wiki/Bridge-setup-with-Docker)
