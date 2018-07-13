@@ -12,4 +12,4 @@
 * [Creating and managing chats](https://github.com/tulir/mautrix-telegram/wiki/Creating-and-managing-chats)
 * [Relay bot](https://github.com/tulir/mautrix-telegram/wiki/Relay-bot)
 * [Management commands](https://github.com/tulir/mautrix-telegram/wiki/Management-commands)
-* [Provisioning API](https://github.com/tulir/mautrix-telegram/wiki/Provisioning-API) (upcoming)
+* [Provisioning API](https://github.com/tulir/mautrix-telegram/wiki/Provisioning-API)
