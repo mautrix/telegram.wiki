@@ -18,3 +18,4 @@ Telegram chat: [`mautrix_telegram`](https://t.me/mautrix_telegram) (bridged to M
 * [Relay bot](https://github.com/tulir/mautrix-telegram/wiki/Relay-bot)
 * [Management commands](https://github.com/tulir/mautrix-telegram/wiki/Management-commands)
 * [Provisioning API](https://github.com/tulir/mautrix-telegram/wiki/Provisioning-API)
+* [DBMS migration](https://github.com/tulir/mautrix-telegram/wiki/Database-management-system-migration)
