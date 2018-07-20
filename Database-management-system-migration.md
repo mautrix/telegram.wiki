@@ -8,3 +8,8 @@ $ python -m mautrix_telegram.scripts.dbms_migrate -f <source db> -t <target db>
 ```
 
 Both `<source db>` and `<target db>` are full database URLs, e.g. `sqlite:///mautrix-telegram.db` and `postgres:///user:password@localhost/mautrixtelegram`
+
+Steps:
+1. Update the database URI in the config
+2. Initiailize the new database with `alembic upgrade head`
+3. Run the database migration script
