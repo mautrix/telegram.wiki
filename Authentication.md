@@ -35,10 +35,23 @@ You can also log in with your own relay bot. This is more limited than real acco
 
 **Finally:** If all went well, the bot should inform you of a successful login and the bridge should start creating portal rooms for all your Telegram groups and invite you to them. The bridge won't automatically create rooms for private chats: see "Private messages" at the bottom of [Creating and managing chats](https://github.com/tulir/mautrix-telegram/wiki/Creating-and-managing-chats#private-messages)
 
+## Replacing Telegram account's Matrix puppet with Matrix account
+_New in version 0.3.0_
+
+When you are logged in with your Telegram account, you can replace the Matrix puppet of your Telegram account with your Matrix account. When you do so, messages that you send from other Telegram clients will be sent from your Matrix account.
+
+Also, until [matrix-org/synapse#2954](https://github.com/matrix-org/synapse/issues/2954) is fixed, it is the only way to enable bridging of ephemeral events, such as presence, typing notifications and read receipts.
+
+1. Ask for login methods with `login-matrix`
+2. Either send your access token to the room, or click the link sent by the bot and fill the login form.
+3. After logging in, the default Matrix puppet of your Telegram account should leave rooms, and your account should join all rooms the puppet was in.
+
 ## Registering
 _New in version 0.2.0_
 
 As with login, you shouldn't register in a room with other users. Registering via the web UI is not currently possible.
+
+Please note that Telegram might not like users who register using 3rd party clients. To avoid getting banned, it is recommended to register with a real phone number (i.e. not an online SMS service) using an official client (web/desktop/android/ios)
 
 **Registration has not been tested, but it should work like this:**
 
