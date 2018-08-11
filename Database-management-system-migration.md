@@ -7,7 +7,7 @@ The  script is located in [mautrix_telegram/scripts/dbms_migrate](https://github
 $ python -m mautrix_telegram.scripts.dbms_migrate -f <source db> -t <target db>
 ```
 
-Both `<source db>` and `<target db>` are full database URLs, e.g. `sqlite:///mautrix-telegram.db` and `postgres:///user:password@localhost/mautrixtelegram`
+Both `<source db>` and `<target db>` are full database URLs, e.g. `sqlite:///mautrix-telegram.db` and `postgres://user:password@localhost/mautrixtelegram`
 
 Steps:
 
