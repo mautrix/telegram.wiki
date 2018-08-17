@@ -38,6 +38,8 @@ You can also log in with your own relay bot. This is more limited than real acco
 ## Replacing Telegram account's Matrix puppet with Matrix account
 _New in version 0.3.0_
 
+**N.B.** Currently only users on the same homeserver as the bridge can log in with their Matrix account.
+
 When you are logged in with your Telegram account, you can replace the Matrix puppet of your Telegram account with your Matrix account. When you do so, messages that you send from other Telegram clients will be sent from your Matrix account.
 
 Also, until [matrix-org/synapse#2954](https://github.com/matrix-org/synapse/issues/2954) is fixed, it is the only way to enable bridging of ephemeral events, such as presence, typing notifications and read receipts.
