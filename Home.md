@@ -1,9 +1,11 @@
 Welcome to the mautrix-telegram wiki!
 
-## Discussion
-Matrix room: [`#telegram:maunium.net`](https://matrix.to/#/#telegram:maunium.net)
+This wiki is mostly targeted towards people who are hosting the bridge themselves. If you don't want to host it yourself, you can use the instance hosted on t2bot.io. When using the t2bot.io instance, refer to their instructions at [t2bot.io/telegram](https://t2bot.io/telegram/). For help with the t2bot.io instance, join [#help:t2bot.io](https://matrix.to/#/#help:t2bot.io).
 
-Telegram chat: [`mautrix_telegram`](https://t.me/mautrix_telegram) (bridged to Matrix room)
+## Discussion
+Matrix room: [#telegram:maunium.net](https://matrix.to/#/#telegram:maunium.net)
+
+Telegram chat: [t.me/mautrix_telegram](https://t.me/mautrix_telegram) (bridged to Matrix room)
 
 ## Table of contents
 ### Setup
