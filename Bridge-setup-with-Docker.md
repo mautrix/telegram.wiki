@@ -14,7 +14,7 @@ _New in version 0.2.0_
    ```
 3. Update the config to your liking. Don't change the database URI.
 4. Generate the appservice registration by running the container again, same command as above.
-5. Add the path to the registration file to your synapse `homeserver.yaml` under `app_service_config_files`.
+5. Add the path to the registration file to your Synapse's `homeserver.yaml` under `app_service_config_files`. Restart Synapse to apply changes.
 6. Run the bridge:
    ```
    docker run --restart unless-stopped -v `pwd`:/data:z docker.io/tulir/mautrix-telegram:<version>
