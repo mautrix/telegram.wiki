@@ -10,7 +10,7 @@
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
 2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master#egg=mautrix_telegram[all]`
-   * `[all]` at the end will install all optional dependencies. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
+   * `[all]` at the end will install all optional dependencies. Some of the optional dependencies may need additional native packages. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking.
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
@@ -30,7 +30,7 @@
    1. Create with `virtualenv -p /usr/bin/python3 .venv`
    2. Activate with `source .venv/bin/activate`
 2. Install dependencies with `pip install -r requirements.txt`
-   * Optionally, add `-r optional-requirements.txt` to install optional dependencies. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
+   * Optionally, add `-r optional-requirements.txt` to install optional dependencies. Some of the optional dependencies may need additional native packages. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
 3. Continue from step #3 of production setup.
 
 ### Upgrading
