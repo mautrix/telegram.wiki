@@ -9,7 +9,7 @@ If you don't want any optional dependencies, just remove the `[all]`.
 ### Development setup
 To install all optional dependencies, use `pip install --upgrade -r optional-requirements.txt`
 
-To install specific optional dependencies, install the packages listed "Required packages".
+To install specific optional dependencies, install the packages listed "Required packages" from the table of optional dependencies below.
 
 ### Docker
 The docker image contains all optional dependencies. Currently they can't be easily disabled.
