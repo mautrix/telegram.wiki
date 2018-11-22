@@ -3,23 +3,26 @@ _New in version 0.2.0_
 ## Requirements
 * Docker
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
-* Telegram app ID and hash (get from [my.telegram.org](https://my.telegram.org/apps))
+* Telegram app ID and hash so the bridge can use the Telegram API
+  * You can get these from [my.telegram.org](https://my.telegram.org/apps). Telegram will ask you to enter some information to identify a "new app". The new app you are registering is your instance of the mautrix-telegram bridge, so you can enter what you wish (but you *must* enter something).
 
 ## Setup
-0. Create a directory for the bridge and cd into it.
+0. Create a directory for the bridge and cd into it: `mkdir mautrix-telegram && cd mautrix-telegram`
 1. Pull the docker image with `docker pull docker.io/tulir/mautrix-telegram:<version>`. Replace <version> with the version you want to run (e.g. `latest` or `v0.2.0-rc2`).
-2. Run the container the first time to have it create a config file for you:
+2. Run the container for the first time, so it can create a config file for you:
    ```
    docker run --rm -v `pwd`:/data:z docker.io/tulir/mautrix-telegram:<version>
    ```
-3. Update the config to your liking. Don't change the database URI if using SQLite.
+3. Update the config to your liking. Don't forget to change the `address` and `domain` to match those of your server and to enter your Telegram `api_id` and `api_hash`. Don't change the database URI if using SQLite.
 4. Generate the appservice registration by running the container again, same command as above.
-5. Add the path to the registration file to your Synapse's `homeserver.yaml` under `app_service_config_files`. Restart Synapse to apply changes.
-6. Run the bridge:
+5. Add the path to the registration file to your Synapse's `homeserver.yaml` under the `app_service_config_files` section:
+`app_service_config_files: ["/path/to/your/mautrix-telegram/registration.yaml"]`
+6. Restart Synapse to apply changes.
+7. Run the bridge:
    ```
-   docker run --restart unless-stopped -v `pwd`:/data:z docker.io/tulir/mautrix-telegram:<version>
+   docker run --restart unless-stopped -p 8080:8080 -v `pwd`:/data:z docker.io/tulir/mautrix-telegram:<version>
    ```
 
 ## Upgrading
 1. Pull the new version (setup step 1)
-2. Start the new version (setup step 6)
+2. Start the new version (setup step 7)
