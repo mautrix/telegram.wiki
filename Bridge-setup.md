@@ -9,7 +9,7 @@
 1. Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
-2. Install the bridge with `pip install --upgrade https://github.com/tulir/mautrix-telegram/tarball/master#egg=mautrix_telegram[all]`
+2. Install the bridge with `pip install --upgrade mautrix_telegram[all]`
    * `[all]` at the end will install all optional dependencies. Some of the optional dependencies may need additional native packages. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking.
