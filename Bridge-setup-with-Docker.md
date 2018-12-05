@@ -8,7 +8,7 @@ _New in version 0.2.0_
 
 ## Setup
 0. Create a directory for the bridge and cd into it: `mkdir mautrix-telegram && cd mautrix-telegram`
-1. Pull the docker image with `docker pull docker.io/tulir/mautrix-telegram:<version>`. Replace <version> with the version you want to run (e.g. `latest` or `v0.2.0-rc2`).
+1. Pull the docker image with `docker pull docker.io/tulir/mautrix-telegram:<version>`. Replace `<version>` with the version you want to run (e.g. `latest` or `v0.2.0-rc2`).
 2. Run the container for the first time, so it can create a config file for you:
    ```
    docker run --rm -v `pwd`:/data:z docker.io/tulir/mautrix-telegram:<version>
