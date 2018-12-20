@@ -15,7 +15,7 @@ Commands to authenticate with Telegram.
 
 | Command              | Usage                                 |
 |----------------------|---------------------------------------|
-| **login**            | Get instructions on how to log in.    |
+| **login** [_mxid_]   | Get instructions on how to log in. Admins can use the _mxid_ parameter to log in as another user. |
 | **register** <_phone_> <_full name_> | Register to Telegram. |
 | **logout**           | Log out from Telegram.                |
 | **ping**             | Check if you're logged into Telegram. |
