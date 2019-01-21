@@ -11,7 +11,7 @@ Telegram chat: [t.me/mautrix_telegram](https://t.me/mautrix_telegram) (bridged t
 ### Setup
 * [Bridge setup](https://github.com/tulir/mautrix-telegram/wiki/Bridge-setup)
 * [Optional dependencies](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies)
-* [Docker](https://github.com/tulir/mautrix-telegram/wiki/Bridge-setup-with-Docker)
+* [Bridge setup with Docker](https://github.com/tulir/mautrix-telegram/wiki/Bridge-setup-with-Docker)
 * [Migrating from Telematrix](https://github.com/tulir/mautrix-telegram/wiki/Migrating-from-Telematrix)
 
 ### Usage
