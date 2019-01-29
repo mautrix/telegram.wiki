@@ -12,7 +12,7 @@
 2. Install the bridge with `pip install --upgrade mautrix-telegram[all]`
    * `[all]` at the end will install all optional dependencies. Some of the optional dependencies may need additional native packages. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
 3. Copy `example-config.yaml` to `config.yaml`.
-4. Update the config to your liking.
+4. Update the config to your liking. You'll at least need to change the homeserver settings and `api_id`/`api_hash` in the `telegram` section.
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
