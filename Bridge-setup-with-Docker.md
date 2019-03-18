@@ -7,7 +7,8 @@ _New in version 0.2.0_
   * You can get these from [my.telegram.org](https://my.telegram.org/apps). Telegram will ask you to enter some information to identify a "new app". The new app you are registering is your instance of the mautrix-telegram bridge, so you can enter what you wish (but you *must* enter something).
 
 ## Setup
-0. Create a directory for the bridge and cd into it: `mkdir mautrix-telegram && cd mautrix-telegram`
+0. Create a directory for the bridge and cd into it: `mkdir mautrix-telegram && cd mautrix-telegram`.  
+   **N.B.** The docker image will `chown` its `/data` directory to UID 1337. The commands below mount the working directory as `/data`, so make sure you always run them in the correct directory.
 1. Pull the docker image with `docker pull docker.io/tulir/mautrix-telegram:<version>`. Replace `<version>` with the version you want to run (e.g. `latest` or `v0.2.0-rc2`).
 2. Run the container for the first time, so it can create a config file for you:
    ```
