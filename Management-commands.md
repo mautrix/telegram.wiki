@@ -19,11 +19,11 @@ Commands to authenticate with Telegram.
 | **register** <_phone_> <_full name_> | Register to Telegram.                                                       |
 | **logout**                           | Log out from Telegram.                                                      |
 | **login-matrix**                     | Replace your Telegram account's Matrix puppet with your own Matrix account. |
-| †**ping-matrix**                     | Pings the server with the stored matrix authentication.                     |
+| **ping-matrix**                      | Pings the server with the stored matrix authentication.                     |
 | **ping**                             | Check if you're logged into Telegram.                                       |
 | **ping-bot**                         | Get info of the message relay Telegram bot.                                 |
 | **username** <_new username_>        | Change your Telegram username.                                              |
-| †**session** <`list`\|`terminate`> [_hash_] | View or delete other Telegram sessions.                              |
+| **session** <`list`\|`terminate`> [_hash_] | View or delete other Telegram sessions.                               |
 
 ## Creating portals
 Commands to make connections to Telegram chats.
@@ -66,9 +66,9 @@ Some bridge settings can be set on a per-portal basis. The `!tg config` command 
 |---------------------------------------|-------------------------------------------------------------------|
 | **search** [_-r\|--remote_] <_query_> | Search your contacts or the Telegram servers for users.           |
 | **sync** [`chats`\|`contacts`\|`me`]  | Synchronize your chat portals, contacts and/or own info.          |
-| †**sync-state**                        | Fetch Matrix room state to ensure the bridge has up-to-date info. |
-| †**id**                                | Get the ID of the Telegram chat where this room is bridged.       |
-| †**play** <_play ID_>                  | Play a Telegram game.                                             |
+| **sync-state**                        | Fetch Matrix room state to ensure the bridge has up-to-date info. |
+| **id**                                | Get the ID of the Telegram chat where this room is bridged.       |
+| **play** <_play ID_>                  | Play a Telegram game.                                             |
 
 ## Administration
 Bridge admin commands that do advanced things.
@@ -79,7 +79,7 @@ Bridge admin commands that do advanced things.
 | **filter** <`whitelist`\|`blacklist`> <_chat ID_> | Allow or disallow bridging a specific chat.             |
 | **clean-rooms**                                   | Clean up unused portal/management rooms.                |
 | **set-pl** <_level_> [_mxid_]                     | Set a temporary power level without affecting Telegram. |
-| †**clear-db-cache** <`portal`\|`puppet`\|`user`>   | Clear internal database caches                          |
-| †**reload-user** [_mxid_]                          | Reload and reconnect a user                             |
+| **clear-db-cache** <`portal`\|`puppet`\|`user`>   | Clear internal database caches                          |
+| **reload-user** [_mxid_]                          | Reload and reconnect a user                             |
 
 <!-- † Not yet in a release -->
