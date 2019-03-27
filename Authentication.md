@@ -25,7 +25,7 @@ _New in version 0.3.0_
 You can also log in with your own relay bot. This is more limited than real accounts, but it means you can appear as yourself on Telegram without giving the bridge access to your real account.
 
 #### In-Matrix
-4. Send your phone number to the room.
+4. Send your bot token to the room.
 
 #### Web
 4. Click the link sent by the bot and click "Use bot token".
