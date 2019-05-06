@@ -25,14 +25,13 @@
 2. Update the database with the command in install step #7.
 
 ## Development setup
-**N.B.** This is the **development** setup, dependency version ranges are not locked at all. Use the production setup if you want to make sure you get the correct versions of dependencies.
-
 0. Clone the repository.
 1. _Optional, but strongly recommended:_ Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .venv`
    2. Activate with `source .venv/bin/activate`
 2. Install dependencies with `pip install -r requirements.txt`
    * Optionally, add `-r optional-requirements.txt` to install optional dependencies. Some of the optional dependencies may need additional native packages. See the [optional dependencies wiki page](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) for more info.
+   * **N.B.** Dependency version ranges are not locked in `requirements.txt`. Use `pip install .` instead if you want dependencies that are guaranteed to work (`pip install .[all]` for optional dependencies).
 3. Continue from step #3 of production setup.
 
 ### Upgrading
