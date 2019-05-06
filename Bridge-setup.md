@@ -25,6 +25,8 @@
 2. Update the database with the command in install step #7.
 
 ## Development setup
+**N.B.** This is the **development** setup, dependency version ranges are not locked at all. Use the production setup if you want to make sure you get the correct versions of dependencies.
+
 0. Clone the repository.
 1. _Optional, but strongly recommended:_ Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .venv`
