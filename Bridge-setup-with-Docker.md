@@ -11,7 +11,7 @@ Docker images are hosted on [dock.mau.dev](https://mau.dev/tulir/mautrix-telegra
 
 0. Create a directory for the bridge and cd into it: `mkdir mautrix-telegram && cd mautrix-telegram`.  
    **N.B.** The docker image will `chown` its `/data` directory to UID 1337. The commands below mount the working directory as `/data`, so make sure you always run them in the correct directory.
-1. Pull the docker image with `docker pull dock.mau.dev/tulir/mautrix-telegram:<version>`. Replace `<version>` with the version you want to run (e.g. `latest` or `v0.2.0-rc2`).
+1. Pull the docker image with `docker pull dock.mau.dev/tulir/mautrix-telegram:<version>`. Replace `<version>` with the version you want to run (e.g. `latest` or `v0.6.0`).
 2. Run the container for the first time, so it can create a config file for you:
    ```
    docker run --rm -v `pwd`:/data:z dock.mau.dev/tulir/mautrix-telegram:<version>
@@ -23,7 +23,7 @@ Docker images are hosted on [dock.mau.dev](https://mau.dev/tulir/mautrix-telegra
 6. Restart Synapse to apply changes.
 7. Run the bridge:
    ```
-   docker run --restart unless-stopped -p 8080:8080 -v `pwd`:/data:z dock.mau.dev/tulir/mautrix-telegram:<version>
+   docker run --restart unless-stopped -p 29317:29317 -v `pwd`:/data:z dock.mau.dev/tulir/mautrix-telegram:<version>
    ```
 
 ## Upgrading
