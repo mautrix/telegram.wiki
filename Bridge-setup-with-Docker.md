@@ -29,3 +29,20 @@ Docker images are hosted on [dock.mau.dev](https://mau.dev/tulir/mautrix-telegra
 ## Upgrading
 1. Pull the new version (setup step 1)
 2. Start the new version (setup step 7)
+
+
+## Docker compose
+Create a directory as in step #0 and create `docker-compose.yml` that contains something like this:
+```yaml
+version: "3.7"
+
+services:
+  mautrix-telegram:
+    container_name: mautrix-telegram
+    image: dock.mau.dev/tulir/mautrix-telegram:<version>
+    restart: unless-stopped
+    volumes:
+    - .:/data
+```
+
+Use `docker-compose up -d` to start, `docker-compose stop` to stop and `docker-compose pull` to update.
