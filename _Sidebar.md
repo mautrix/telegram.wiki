@@ -14,3 +14,4 @@
 * [Management commands](https://github.com/tulir/mautrix-telegram/wiki/Management-commands)
 * [Provisioning API](https://github.com/tulir/mautrix-telegram/wiki/Provisioning-API)
 * [DBMS migration](https://github.com/tulir/mautrix-telegram/wiki/Database-management-system-migration)
+* [Manhole](https://github.com/tulir/mautrix-telegram/wiki/Manhole)
