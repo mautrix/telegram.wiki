@@ -1,5 +1,5 @@
 ## Requirements
-* Python 3.5.3 or higher with `pip` and `virtualenv` (**n.b.** Python 3.5 support will be dropped starting with v0.7.0)
+* Python 3.5.3 or higher with `pip` and `virtualenv` (**n.b.** Python 3.5 support will be dropped starting with v0.7.0. Python 3.7 or higher is recommended.)
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 * Telegram app ID and hash (get from [my.telegram.org](https://my.telegram.org/apps))
 * If installing optional dependencies, see the [optional dependencies](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies) wiki page.
