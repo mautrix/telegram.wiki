@@ -2,9 +2,9 @@ _New in version 0.7.0_
 
 The "manhole" allows server administrators to access a Python shell on a running bridge. This is a very powerful mechanism for administration and debugging.
 
-To enable it, update the config and restart the bridge: set `manhole` -> `enabled` to `true` and `manhole` -> `whitelist` to the list of system UIDs you want to allow connecting. After that, use `open-manhole <uid>` as an admin user to open the manhole for the given UID.
+To enable it, update the config and restart the bridge: set `manhole` -> `enabled` to `true` and `manhole` -> `whitelist` to the list of system UIDs you want to allow connecting. After that, send `open-manhole <uid>` to the bridge bot on Matrix as a bridge admin user to open the manhole for the given UID.
 
-When the manhole is open, you can open a connection with `nc -NU /var/tmp/mautrix-telegram.manhole`. Optionally, install `rlwrap` and use `rlwrap nc` instead of `nc` to get a nicer prompt.
+When the manhole is open, you can open a connection with `nc -NU /var/tmp/mautrix-telegram.manhole` in your normal shell. Optionally, install `rlwrap` and use `rlwrap nc` instead of `nc` to get a nicer prompt.
 
 If you're running the bridge in Docker, you need to `apk install netcat-openbsd` to be able to use the `-U` flag. `rlwrap` isn't available in Alpine. Alternatively, you can mount the socket to the host and connect with the host's netcat and rlwrap.
 
