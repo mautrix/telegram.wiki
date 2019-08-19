@@ -10,4 +10,4 @@ If you're running the bridge in Docker, you need to `apk install netcat-openbsd`
 
 To close the connection, use `ctrl+C` or `exit()`. To close the manhole, use the `close-manhole` management command or use `bridge.manhole.close()` inside the manhole.
 
-Inside the manhole, `bridge` refers to the main class instance. Refer to the source code to see how everything works.
+Inside the manhole, `bridge` refers to the main class instance. Refer to the source code to see how everything works. In Python versions 3.7 and up, the manhole supports top-level `await` expressions.
