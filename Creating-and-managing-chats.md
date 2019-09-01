@@ -5,7 +5,7 @@ New portal rooms for existing Telegram chats should be created when:
 2. The user logs in to Telegram
 3. A message or an invite is received in the Telegram chat
 
-If a portal room is somehow broken, you can tell the bridge to forget it using the command `delete-portal`. The portal room will be recreated when one of the conditions above is fulfilled.
+If a portal room is somehow broken, you can tell the bridge to forget it using the command `delete-portal`. The portal room will be recreated when one of the conditions above is fulfilled. Note that automatic portal creation at startup/login is only for group chats. Private chat portals are only created when you receive a message or start a chat.
 
 ### New Telegram chats for existing Matrix rooms
 You can use the `create` command to create a new Telegram chat for an existing Matrix room.
