@@ -28,5 +28,6 @@ Required packages in parentheses indicate a large dependency of the other packag
 † Also needs to be enabled in config
 
 ## Notes
+* Pillow's webp support requires libwebp
 * `cryptg` and `lxml` require `python3-dev` or equivalent package and a C compiler (`build-essential` in Debian)
 * If you want to use an existing `ffmpeg` installation for `moviepy`, set the `FFMPEG_BINARY` environment variable before starting the bridge. If it's not set, a ffmpeg binary will be downloaded automatically.
