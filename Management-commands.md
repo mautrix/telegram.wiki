@@ -5,10 +5,11 @@ Management commands only work if the bridge bot is in the room. This means that 
 If the room you send the command to does not have users other than you and the bridge bot, you do not have to prefix commands, i.e. you can literally write `help` to get the help message. **If the room has more users, you must use the command prefix (`!tg` by default). For example: `!tg help`.** The command prefix is always allowed even if it's not required.
 
 ## Generic bridge commands
-| Command    | Usage                                     |
-|------------|-------------------------------------------|
-| **help**   | Show this help message.                   |
-| **cancel** | Cancel an ongoing action (such as login). |
+| Command     | Usage                                     |
+|-------------|-------------------------------------------|
+| **help**    | Show this help message.                   |
+| **cancel**  | Cancel an ongoing action (such as login). |
+| **version** | View the bridge name and version.         |
 
 ## Authentication
 Commands to authenticate with Telegram.
@@ -69,6 +70,7 @@ Some bridge settings can be set on a per-portal basis. The `!tg config` command 
 | **sync-state**                        | Fetch Matrix room state to ensure the bridge has up-to-date info. |
 | **id**                                | Get the ID of the Telegram chat where this room is bridged.       |
 | **play** <_play ID_>                  | Play a Telegram game.                                             |
+| **caption** <_caption_>               | Set a caption for the next image or file you send.                |
 
 ## Administration
 Bridge admin commands that do advanced things.
