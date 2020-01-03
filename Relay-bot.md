@@ -4,8 +4,10 @@ The bridge supports using a Telegram bot to relay messages for unauthenticated u
 
 ## Creating relaybots from matrix
 If you haven't yet, [create a new bot on Telegram](https://core.telegram.org/bots).
+
 To do this is, start a chat with Telegram's “BotFather” master bot and ask it to create a bot for you:
 `pm botfather`
+
 then follow its instructions. Make note of the HTTP API token it returns.
 
 Next, configure the bridge to use the bot: in `config.yaml`, simply add the bot token BotFather gave you to the `telegram` → `bot_token` configuration. Restart mautrix-telegram to use the updated configuration.
