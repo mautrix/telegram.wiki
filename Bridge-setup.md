@@ -17,7 +17,7 @@
 5. Generate the appservice registration with `python -m mautrix_telegram -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
-6. Add the path to the registration file (`registration.yaml`) to your Synapse's `homeserver.yaml` under `app_service_config_files`. Restart Synapse to apply changes.
+6. Add the path to the registration file (`registration.yaml` by default) to your Synapse's `homeserver.yaml` under `app_service_config_files`. Restart Synapse to apply changes.
 7. Create the database with `alembic upgrade head`. If you have a custom config path, use `alembic -x config=/path/to/config.yaml upgrade head`
 8. Run the bridge `python -m mautrix_telegram`.
 
