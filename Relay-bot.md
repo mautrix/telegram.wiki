@@ -11,8 +11,18 @@ The bridge supports using a Telegram bot to relay messages for unauthenticated u
 ## Creating relaybot portals from Telegram
 You can also create portals from Telegram if you have the relay bot set up and have allowed creating portals from telegram in the config (`bridge` → `relaybot` → `authless_portals`). Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
 
-## Membership events
-By default, the relaybot will bridge membership events. This
+## Message format configuration
+The format of messages and membership events that the bot sends to Telegram can be configured both [bridge-wide](https://github.com/tulir/mautrix-telegram/blob/v0.7.0/example-config.yaml#L221-L255) and per-room. Per-room configs can be managed using the `!tg config` command.
+
+For example, to disable bridging of membership events in a room, you can run
+
+```
+!tg config set state_event_formats join: ''
+leave: ''
+name_change: ''
+```
+
+which sets the `state_event_formats` config option to an object containing the empty strings `join`, `leave` and `name_change`.
 
 
 ## Commands
