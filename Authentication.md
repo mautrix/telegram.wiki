@@ -3,7 +3,8 @@ As logging in requires you to send the phone code and possibly also your 2FA pas
 
 If you have 2-factor auth enabled or if you are logging in with a bot token, you should use the web login, as otherwise the homeserver database will likely contain your password/token in plaintext form.
 
-1. Start the login process with `login`.
+0. Start chat with telegrambot in Riot / other client ( default "@telegrambot:yourhost.com" )
+1. Initiate the login process with `login`.
 2. The bot should tell you to use the web interface or login in-Matrix. If you have enabled both login modes in the config, the bot will give you both options.
 3. Choose the login method you want and follow the instructions under that heading, then go to the "Finally" section.
 
