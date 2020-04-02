@@ -13,7 +13,7 @@ Telegram chat: [t.me/mautrix_telegram](https://t.me/mautrix_telegram) (bridged t
 * [Bridge setup with Docker](https://github.com/tulir/mautrix-telegram/wiki/Bridge-setup-with-Docker)
 * [Optional dependencies](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies)
 * [Migrating from Telematrix](https://github.com/tulir/mautrix-telegram/wiki/Migrating-from-Telematrix)
-* [End-to-bridge encryption](https://github.com/tulir/mautrix-telegram/wiki/End-to-bridge-encryption)
+* [End-to-bridge encryption](https://github.com/tulir/mautrix-telegram/wiki/End‐to‐bridge-encryption)
 
 ### Usage
 * [Authentication](https://github.com/tulir/mautrix-telegram/wiki/Authentication)
