@@ -16,7 +16,7 @@ Docker images are hosted on [dock.mau.dev](https://mau.dev/tulir/mautrix-telegra
    ```
    docker run --rm -v `pwd`:/data:z dock.mau.dev/tulir/mautrix-telegram:<version>
    ```
-3. Update the config to your liking. Don't forget to change the `address` and `domain` to match those of your server and to enter your Telegram `api_id` and `api_hash`. Don't change the database URI if using SQLite.
+3. Update the config to your liking. Don't forget to change the `address` and `domain` to match those of your server and to enter your Telegram `api_id` and `api_hash`. Don't change the database URI if using SQLite. You likely also want to edit `bridge.permissions` to give yourself admin access. For example, to give admin access to the whole domain, it would be `"example.com": admin`
 4. Generate the appservice registration by running the container again, same command as above.
 5. Add the path to the registration file to your Synapse's `homeserver.yaml` under the `app_service_config_files` section:
 `app_service_config_files: ["/path/to/your/mautrix-telegram/registration.yaml"]`
