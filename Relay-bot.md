@@ -7,7 +7,8 @@ The bridge supports using a Telegram bot to relay messages for unauthenticated u
 1. Configure the bridge to use the bot you created by setting the token you got from BotFather in the `telegram` → `bot_token` field in the bridge's config.
 2. Restart the bridge and check status with the `!tg ping-bot` command on Matrix.
 3. Invite the relaybot to groups where you want it to bridge messages from unauthenticated Matrix users. If you're logged in to the bridge, you can use `!tg ping-bot`, click the user pill and click invite directly. If not, you can add the bot on the Telegram side.
-4. To then add a matrix user to the room so they can communicate via relaybot, type `!invite <mxid>` in the bridged room.
+
+If the room was created by the bridge and you don't have invite permissions, you can either use `!tg set-pl` to give yourself permissions, or `!invite <mxid>` to invite users through the bridge bot.
 
 ## Creating relaybot portals from Telegram
 You can also create portals from Telegram if you have the relay bot set up and have allowed creating portals from telegram in the config (`bridge` → `relaybot` → `authless_portals`). Simply invite the relay bot to your Telegram chat and use the `/portal` command. If the chat is public, the bot should create the portal and reply with a room alias. If the chat is private, you'll need to invite Matrix users manually with `/invite <mxid>`.
