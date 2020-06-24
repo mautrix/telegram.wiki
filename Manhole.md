@@ -6,7 +6,7 @@ To enable it, update the config and restart the bridge: set `manhole` -> `enable
 
 When the manhole is open, you can open a connection with `nc -NU /var/tmp/mautrix-telegram.manhole` in your normal shell. Optionally, install `rlwrap` and use `rlwrap nc` instead of `nc` to get a nicer prompt.
 
-If you're running the bridge in Docker, you need to `apk install netcat-openbsd` to be able to use the `-U` flag. `rlwrap` isn't available in Alpine. Alternatively, you can mount the socket to the host and connect with the host's netcat and rlwrap.
+If you're running the bridge in Docker, you need to `apk add netcat-openbsd` to be able to use the `-U` flag. `rlwrap` isn't available in Alpine. Alternatively, you can mount the socket to the host and connect with the host's netcat and rlwrap.
 
 To close the connection, use `ctrl+C` or `exit()`. To close the manhole, use the `close-manhole` management command or use `bridge.manhole.close()` inside the manhole.
 
