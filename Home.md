@@ -14,6 +14,7 @@ Telegram chat: [t.me/mautrix_telegram](https://t.me/mautrix_telegram) (bridged t
 * [Optional dependencies](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies)
 * [Migrating from Telematrix](https://github.com/tulir/mautrix-telegram/wiki/Migrating-from-Telematrix)
 * [End-to-bridge encryption](https://github.com/tulir/mautrix-telegram/wiki/End‐to‐bridge-encryption)
+* [Troubleshooting](https://github.com/tulir/mautrix-telegram/wiki/Troubleshooting)
 
 ### Usage
 * [Authentication](https://github.com/tulir/mautrix-telegram/wiki/Authentication)
