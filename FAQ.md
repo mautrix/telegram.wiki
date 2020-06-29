@@ -1,0 +1,3 @@
+### Why is the bridge bot not accepting invites?
+
+If the bridge starts up successfully, but inviting the bot doesn't work and the logs don't show any errors, it usually means the homeserver isn't sending events to the appservice. This happens if there was a misconfiguration in the appservice address/hostname/port config or if the homeserver can't reach the appservice for some other reason. The homeserver logs should contain errors if that is the case (grep for `transactions` in Synapse's `homeserver.log`).
