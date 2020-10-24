@@ -4,7 +4,7 @@ The bridge can optionally encrypt messages between Matrix users and the bridge t
 
 To enable it, first make sure the bridge is installed with the `e2be` [optional dependency](https://github.com/tulir/mautrix-telegram/wiki/Optional-dependencies).
 
-You'll also need to have the [login_shared_secret](https://github.com/tulir/mautrix-telegram/blob/v0.8.0-rc2/mautrix_telegram/example-config.yaml#L162-L167) configured. In more recent versions of the bridge (mautrix-python 0.8.0+), you only need a homeserver with [MSC2778](https://github.com/matrix-org/matrix-doc/pull/2778) support, i.e. Synapse 1.21 or later.
+<del>You'll also need to have the [login_shared_secret](https://github.com/tulir/mautrix-telegram/blob/v0.8.0-rc2/mautrix_telegram/example-config.yaml#L162-L167) configured.</del> In more recent versions of the bridge (v0.9.0+, with mautrix-python 0.8.0+), you only need a homeserver with [MSC2778](https://github.com/matrix-org/matrix-doc/pull/2778) support, i.e. Synapse 1.21 or later.
 
 After that, simply enable the option in the config (`bridge` → `encryption`). If you only set `allow: true`, the bridge won't enable encryption on its own, but will work in encrypted rooms. If you set `default: true`, the bridge will automatically enable encryption in new portals.
 
