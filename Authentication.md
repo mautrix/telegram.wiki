@@ -45,11 +45,11 @@ When you are logged in with your Telegram account, you can replace the Matrix gh
 
 Also, in servers that don't support [MSC2409](https://github.com/matrix-org/matrix-doc/pull/2409) (i.e. Synapse before v1.22), it is the only way to enable bridging of ephemeral events, such as presence, typing notifications and read receipts.
 
-Since version 0.7.0, you can also enable automatic Matrix puppeting using shared secret login (see [`bridge.login_shared_secret`](https://github.com/tulir/mautrix-telegram/blob/v0.7.0/example-config.yaml#L157-L162) in the config). This way the login is completely transparent to users.
+Since version 0.7.0, you can also enable automatic double puppeting using shared secret login (see [`bridge.login_shared_secret`](https://github.com/tulir/mautrix-telegram/blob/v0.7.0/example-config.yaml#L157-L162) in the config). This way the login is completely transparent to users.
 
 1. Ask for login methods with `login-matrix`
 2. Either send your access token to the room, or click the link sent by the bot and fill the login form.
-3. After logging in, the default Matrix puppet of your Telegram account should leave rooms, and your account should join all rooms the puppet was in.
+3. After logging in, the default Matrix ghost of your Telegram account should leave rooms, and your account should join all rooms the ghost was in.
 
 ## Registering
 _New in version 0.2.0_
