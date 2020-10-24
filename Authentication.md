@@ -36,14 +36,14 @@ You can also log in with your own relay bot. This is more limited than real acco
 
 **Finally:** If all went well, the bot should inform you of a successful login and the bridge should start creating portal rooms for all your Telegram groups and invite you to them. The bridge won't automatically create rooms for private chats: see "Private messages" at the bottom of [Creating and managing chats](https://github.com/tulir/mautrix-telegram/wiki/Creating-and-managing-chats#private-messages)
 
-## Replacing Telegram account's Matrix puppet with Matrix account
+## Double puppeting
 _New in version 0.3.0_
 
-**N.B.** Currently only users on the same homeserver as the bridge can log in with their Matrix account.
+_Changed in version 0.9.0: double puppeting is no longer limited to users on the same homeserver as the bridge_
 
-When you are logged in with your Telegram account, you can replace the Matrix puppet of your Telegram account with your Matrix account. When you do so, messages that you send from other Telegram clients will be sent from your Matrix account.
+When you are logged in with your Telegram account, you can replace the Matrix ghost of your Telegram account with your Matrix account. This is called double-puppeting: the bridge will puppet (have control of) both your Telegram account and your Matrix account. When you do so, messages that you send from other Telegram clients will be sent from your Matrix account.
 
-Also, until [matrix-org/synapse#2954](https://github.com/matrix-org/synapse/issues/2954) is fixed, it is the only way to enable bridging of ephemeral events, such as presence, typing notifications and read receipts.
+Also, in servers that don't support [MSC2409](https://github.com/matrix-org/matrix-doc/pull/2409) (i.e. Synapse before v1.22), it is the only way to enable bridging of ephemeral events, such as presence, typing notifications and read receipts.
 
 Since version 0.7.0, you can also enable automatic Matrix puppeting using shared secret login (see [`bridge.login_shared_secret`](https://github.com/tulir/mautrix-telegram/blob/v0.7.0/example-config.yaml#L157-L162) in the config). This way the login is completely transparent to users.
 
