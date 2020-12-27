@@ -13,6 +13,6 @@ Steps:
 
 0. Stop the bridge
 1. Update the database URI in the config
-2. Initiailize the new database with `alembic upgrade head`
+2. Initiailize the new database with `alembic upgrade head` (for Docker you should `cd /opt/mautrix-telegram/` and you may need to `alembic -x config=/path/to/config.yaml upgrade head`)
 3. Run the database migration script
 4. Start the bridge again
